@@ -1,1 +1,1 @@
-const SCHOOL_API_URL = 'https://script.google.com/macros/s/AKfycbzXqn-3jJ4omRlSt2r95rcUzAIMir8K1VW1tZ0oSGNsBostKqEzKKgLQ3Weiqk8gbuc/exec';
+const SCHOOL_API_URL = 'https://script.google.com/macros/s/AKfycbyRIUs-MQ1JDNyGesn3n_Pq-h_giFQhTuNpdljbNbuf2u50SqHvhrI_bdyKpmiLwbd6/exec';
